@@ -8,7 +8,7 @@
 1. user can design animation in web browser and send to grid for display.
 1. user can manage a collection of animations via web browser.
 
-In no particular order:
+Additional features in no particular order:
 
 * addition of microphone.
 * voice recognition.
