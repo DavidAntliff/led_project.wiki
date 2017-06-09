@@ -11,3 +11,8 @@
     PWM Frequency               ~19 kHz                 ~4.7 kHz
     Global brightness control   PWM at ~440 Hz          Programmable current source
     Chip size                   ~1 mm²                  ~0.65 mm²
+
+
+# Pre-made Boards
+
+[20mm 14x14 panel](https://www.aliexpress.com/item/P20-APA102-full-color-RGB-indoor-LED-Display-unit-panel-14-14pixels-280mm-280mm-Aluminum-plate/1998120344.html)
