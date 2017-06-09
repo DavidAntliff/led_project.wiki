@@ -1,3 +1,5 @@
 [[Requirements]]
 
-[[Architecture]]
+[[Hardware]]
+
+[[Software]]
