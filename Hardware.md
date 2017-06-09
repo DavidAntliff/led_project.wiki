@@ -15,4 +15,10 @@
 
 # Pre-made Boards
 
+## 20mm 14x14 panel
+
 [20mm 14x14 panel](https://www.aliexpress.com/item/P20-APA102-full-color-RGB-indoor-LED-Display-unit-panel-14-14pixels-280mm-280mm-Aluminum-plate/1998120344.html)
+
+47W requires 10A 5V power supply:
+
+*[5V 10A switching power supply](https://www.adafruit.com/product/658)
