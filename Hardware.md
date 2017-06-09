@@ -21,4 +21,4 @@
 
 47W requires 10A 5V power supply:
 
-*[5V 10A switching power supply](https://www.adafruit.com/product/658)
+* [5V 10A switching power supply](https://www.adafruit.com/product/658)
