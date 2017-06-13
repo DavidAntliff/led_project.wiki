@@ -16,6 +16,19 @@
     Global brightness control   PWM at ~440 Hz          Programmable current source
     Chip size                   ~1 mm²                  ~0.65 mm²
 
+### APA102 refresh rate
+
+The APA102 updates each LED at the same time it is programmed. This results in a staggered update across all LEDs. The SK9822 updates all LEDs simultaneously.
+
+There are 32 bits (clocks) per pixel, then 256 pixels are updated in approximately 256 * 32 = 8192 cycles.
+
+At an SPI rate of 4 MHz, this is equivalent to 0.002048 seconds, or 2.05 ms. This allows for a refresh rate up to 488 Hz.
+
+For a refresh rate of 100 Hz (10.0 ms), this implies that the SPI rate must be at least 820 kHz.
+
+For a refresh rate of 30 Hz (33.3 ms), this implies that the SPI rate must be at least 245 kHz however this will provide noticeable "rastering".
+
+Therefore if APA102 devices are used with a 16x16 board, the SPI rate should be at least 1 MHz (122 Hz, 8.2 ms).
 
 # Pre-made Boards
 
