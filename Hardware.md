@@ -23,6 +23,11 @@
 
 * [20mm 14x14 panel](https://www.aliexpress.com/item/P20-APA102-full-color-RGB-indoor-LED-Display-unit-panel-14-14pixels-280mm-280mm-Aluminum-plate/1998120344.html) - APA102, 47W.
 * [20mm 14x14 panel](https://www.aliexpress.com/item/1X-New-arrival-P20-SK9822-fiber-board-plate-RGB-full-color-196-pixels-matrix-LED-screen/32734460607.html) - SK9822, 59W.
+* [APA-P20-14X14H](http://neon-world.com/en/product_detail.php?cid=67&id=149) - [Datasheet](http://neon-world.com/uploads/soft/20161101/1478004156.pdf)
+
+## 16x16 panel, 20mm Pitch
+
+* [APA-P20-16X16H](http://neon-world.com/en/product_detail.php?cid=67&id=150) - [Datasheet](http://neon-world.com/uploads/soft/20161101/1477999112.pdf) - APA102, 51W.
 
 # Power Supplies
 
