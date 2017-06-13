@@ -4,6 +4,7 @@
 * [SK9822 datasheet](http://www.szledcolor.com/download/SK9822%20LED.pdf)
 
 [Understanding the APA102 SuperLED](https://cpldcpu.com/2014/11/30/understanding-the-apa102-superled/)
+
 [SK9822 - A Clone of the APA102?](https://cpldcpu.com/2016/12/13/sk9822-a-clone-of-the-apa102/)
 
 ## Comparison
