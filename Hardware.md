@@ -28,7 +28,7 @@ Boards:
 
 * [Sparkfun Thing](https://www.sparkfun.com/products/13907)
 * [Nano32](http://www.gravitech.us/naiotdebo4mb.html) - no response, avoid.
-* [Wemos Lolin32](http://hackaday.com/2017/05/03/hands-on-hot-new-wemos-esp-32-breakout/) - avoid fakes.
+* [Wemos Lolin32](http://hackaday.com/2017/05/03/hands-on-hot-new-wemos-esp-32-breakout/) - likely to be silicon version 0.
 
 # LED devices
 
