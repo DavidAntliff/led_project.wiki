@@ -6,8 +6,6 @@
 
 [[Software]]
 
-[[Enclosure]]
-
 ## Links
 
 ### Similar Projects
