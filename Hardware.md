@@ -22,7 +22,7 @@
 * ADCs, DACs, I2C, UART, CAN 2.0, SPI, I2S, RMII, PWM.
 * Security.
 
-Watch out for chip revision 0 vs 1.
+Watch out for silicon revision 0 vs 1. [Differences](http://www.espressif.com/sites/default/files/documentation/eco_and_workarounds_for_bugs_in_esp32_en.pdf).
 
 Boards:
 
