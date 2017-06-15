@@ -1,2 +1,3 @@
 * [[Controller]]
 * [[LED Panel]]
+* [[Enclosure]]
