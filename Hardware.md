@@ -35,7 +35,7 @@ For a refresh rate of 30 Hz (33.3 ms), this implies that the SPI rate must be at
 
 Therefore if APA102 devices are used with a 16x16 board, the SPI rate should be at least 1 MHz (122 Hz, 8.2 ms).
 
-# Pre-made Boards
+# Pre-made Arrays
 
 ## 14x14 panel, 20mm Pitch
 
@@ -46,6 +46,14 @@ Therefore if APA102 devices are used with a 16x16 board, the SPI rate should be 
 ## 16x16 panel, 20mm Pitch
 
 * [APA-P20-16X16H](http://neon-world.com/en/product_detail.php?cid=67&id=150) - [Datasheet](http://neon-world.com/uploads/soft/20161101/1477999112.pdf) - APA102, 51W.
+
+## 16x16 flexible panel, 16.67mm Pitch
+
+* [APA102C](https://www.aliexpress.com/item/30-24-pixels-RGB-full-color-APA102C-Flexible-LED-Pixel-Panel-Light-DC5V-panel-size-50cm/32714366621.html) - customise for 16x16, ~US$33.
+
+## 8x8 flexible panel, 16.67mm Pitch
+
+* [APA102C](https://www.aliexpress.com/item/30-24-pixels-RGB-full-color-APA102C-Flexible-LED-Pixel-Panel-Light-DC5V-panel-size-50cm/32714366621.html) - customise for 8x8, ~US$9.
 
 # Power Supplies
 
