@@ -9,7 +9,16 @@
 
 ## Candidates
 
-[ESP32-based](https://espressif.com/en/products/hardware/esp32/overview) ([more](http://esp32.net/)) devices provide WiFi and Bluetooth:
+### ESP32
+
+[ESP32-based](https://espressif.com/en/products/hardware/esp32/overview) devices provide WiFi and Bluetooth.
+
+#### Links
+
+* [esp32.net](http://esp32.net/)
+* [esp32.com Forum](https://www.esp32.com/)
+
+#### Features
 
 * Tensilica Xtensa 32-bit LX6
 * Dual core (except ESP32-S0WD).
@@ -24,7 +33,7 @@
 
 Watch out for silicon revision 0 vs 1. [Differences](http://www.espressif.com/sites/default/files/documentation/eco_and_workarounds_for_bugs_in_esp32_en.pdf).
 
-Boards:
+#### Boards
 
 * [Sparkfun Thing](https://www.sparkfun.com/products/13907)
 * [Nano32](http://www.gravitech.us/naiotdebo4mb.html) - no response, avoid.
