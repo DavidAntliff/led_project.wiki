@@ -31,6 +31,8 @@
 
 Watch out for silicon revision 0 vs 1. [Differences](http://www.espressif.com/sites/default/files/documentation/eco_and_workarounds_for_bugs_in_esp32_en.pdf).
 
+"All chips with date code after 1714 are guaranteed to be post-ECO." -- [source](https://www.esp32.com/viewtopic.php?t=1358#p6181)
+
 #### Boards
 
 * [Sparkfun Thing](https://www.sparkfun.com/products/13907)
